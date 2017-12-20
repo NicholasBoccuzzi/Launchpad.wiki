@@ -37,6 +37,8 @@
 
 
 # New Session Page
+**State:** CurrentUser
+
 * SessionFormContainer
 * * SessionForm
 * * * Username/Password Input
