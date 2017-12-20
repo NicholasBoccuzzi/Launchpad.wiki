@@ -4,6 +4,12 @@
 * * MainPage (all other Components are rendered inside here)
 * * Footer
 
+# Nav Bar
+* Components:
+* * SessionButton
+* * Project Menu
+* * * Project Menu List Items
+
 # Home Page
 * ProjectIndexContainer (Category Tabs)
 * * ProjectIndex
@@ -22,3 +28,8 @@
 * * SessionForm
 ![LPNewSession](https://i.imgur.com/vABz89y.png)
 
+# Search
+* SearchIndexContainer
+* * SearchIndexListItems
+
+![LPSearch](https://i.imgur.com/XNvuar3.png)
