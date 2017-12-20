@@ -60,3 +60,23 @@
 * * New Project Tabs
 
 ![LPNewProject](https://i.imgur.com/PLyWwgn.png)
+
+# Project Show Page
+
+* Project Summary Container
+* * Project Current Stats
+* * Project Movie/Image
+* * Project Summary Body
+* * Project Title
+
+* Project Container
+* * Project Nav
+* * * Campaign Tab
+* * * FAQ Tab
+* * * Updates Tab
+* * * Community Tab
+* * Project Body
+* * Project Rewards Index
+* * * Project Rewards List Items
+
+![LPProjectShow](https://i.imgur.com/4lkt9IZ.png)
