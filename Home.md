@@ -5,3 +5,5 @@ Links:
 [Component Hierarchy](https://github.com/NicholasBoccuzzi/Launchpad/wiki/component-hierarchy)
 
 [MVP List](https://github.com/NicholasBoccuzzi/Launchpad/wiki/mvp-list)
+
+[Routes](https://github.com/NicholasBoccuzzi/Launchpad/wiki/routes)
