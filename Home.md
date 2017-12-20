@@ -7,3 +7,5 @@ Links:
 [MVP List](https://github.com/NicholasBoccuzzi/Launchpad/wiki/mvp-list)
 
 [Routes](https://github.com/NicholasBoccuzzi/Launchpad/wiki/routes)
+
+[Sample State](https://github.com/NicholasBoccuzzi/Launchpad/wiki/sample-state)
