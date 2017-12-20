@@ -5,12 +5,14 @@
 * * Footer
 
 # Nav Bar
+**State:** CurrentUser
 **Note:** Changes when making new Project
 * Components:
 * * SessionButton
 * * Project Menu
 * * * Project Menu List Items
 * *  New Project Button
+
 
 (Under Creating New Project URL)
 * Components:
@@ -21,6 +23,7 @@
 
 
 # Home Page
+**State:** CurrentUser, Projects, Links
 * ProjectIndexContainer (Category Tabs)
 * * ProjectIndex
 * * * Project Index Items
@@ -48,6 +51,7 @@
 ![LPSearch](https://i.imgur.com/XNvuar3.png)
 
 # USER PROFILE
+**State:** CurrentUser, Projects
 * Backed Projects Index Container
 * * Backed Projects Index
 * * * Backed Projects Index Items
@@ -62,6 +66,7 @@
 ![LPNewProject](https://i.imgur.com/PLyWwgn.png)
 
 # Project Show Page
+**State:** CurrentUser, Projects
 
 * Project Summary Container
 * * Project Current Stats
