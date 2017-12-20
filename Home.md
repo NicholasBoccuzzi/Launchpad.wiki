@@ -9,3 +9,5 @@ Links:
 [Routes](https://github.com/NicholasBoccuzzi/Launchpad/wiki/routes)
 
 [Sample State](https://github.com/NicholasBoccuzzi/Launchpad/wiki/sample-state)
+
+[Schema](https://github.com/NicholasBoccuzzi/Launchpad/wiki/schema)
