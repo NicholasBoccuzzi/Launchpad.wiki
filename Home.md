@@ -3,3 +3,5 @@ Welcome to the Launchpad wiki!
 Links:
 
 [Component Hierarchy](https://github.com/NicholasBoccuzzi/Launchpad/wiki/component-hierarchy)
+
+[MVP List](https://github.com/NicholasBoccuzzi/Launchpad/wiki/mvp-list)
