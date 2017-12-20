@@ -36,9 +36,17 @@
 ![LPHome](https://i.imgur.com/do0mhBv.png)
 
 
-# New Session Page
+# New User/Session Page
 **State:** CurrentUser
 
+if NewUser 
+* UserFormContainer
+* * UserForm
+* * * Username/Password Input
+* * * Submit Button
+* * * Facebook Sign In Button
+
+if NewSession
 * SessionFormContainer
 * * SessionForm
 * * * Username/Password Input
