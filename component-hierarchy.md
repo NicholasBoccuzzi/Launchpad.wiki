@@ -5,10 +5,20 @@
 * * Footer
 
 # Nav Bar
+**Note:** Changes when making new Project
 * Components:
 * * SessionButton
 * * Project Menu
 * * * Project Menu List Items
+* *  New Project Button
+
+(Under Creating New Project URL)
+* Components:
+* * Link to Creator Handbook
+* * Link to Campus
+* * Link to Help 
+* * Link to Project Rules
+
 
 # Home Page
 * ProjectIndexContainer (Category Tabs)
@@ -26,6 +36,9 @@
 # New Session Page
 * SessionFormContainer
 * * SessionForm
+* * * Username/Password Input
+* * * Submit Button
+* * * Facebook Sign In Button
 ![LPNewSession](https://i.imgur.com/vABz89y.png)
 
 # Search
