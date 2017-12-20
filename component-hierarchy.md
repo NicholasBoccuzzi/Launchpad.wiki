@@ -53,3 +53,10 @@
 * * * Backed Projects Index Items
 
 ![LPUserProfile](https://i.imgur.com/xASjcIp.png)
+
+# New Project
+* New Project Form Container
+* * New Project Form
+* * New Project Tabs
+
+![LPNewProject](https://i.imgur.com/PLyWwgn.png)
