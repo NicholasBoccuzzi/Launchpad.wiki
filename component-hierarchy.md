@@ -46,3 +46,10 @@
 * * SearchIndexListItems
 
 ![LPSearch](https://i.imgur.com/XNvuar3.png)
+
+# USER PROFILE
+* Backed Projects Index Container
+* * Backed Projects Index
+* * * Backed Projects Index Items
+
+![LPUserProfile](https://i.imgur.com/xASjcIp.png)
