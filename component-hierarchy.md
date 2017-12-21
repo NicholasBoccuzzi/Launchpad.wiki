@@ -4,26 +4,8 @@
 * * MainPage (all other Components are rendered inside here)
 * * Footer
 
-# Nav Bar
-**State:** CurrentUser
-**Note:** Changes when making new Project
-* Components:
-* * SessionButton
-* * Project Menu
-* * * Project Menu List Items
-* *  New Project Button
-
-
-(Under Creating New Project URL)
-* Components:
-* * Link to Creator Handbook
-* * Link to Campus
-* * Link to Help 
-* * Link to Project Rules
-
 
 # Home Page
-**State:** CurrentUser, Projects, Links
 * ProjectIndexContainer (Category Tabs)
 * * ProjectIndex
 * * * Project Index Items
@@ -37,21 +19,14 @@
 
 
 # New User/Session Page
-**State:** CurrentUser
-
 if NewUser 
 * UserFormContainer
 * * UserForm
-* * * Username/Password Input
-* * * Submit Button
-* * * Facebook Sign In Button
 
 if NewSession
 * SessionFormContainer
 * * SessionForm
-* * * Username/Password Input
-* * * Submit Button
-* * * Facebook Sign In Button
+
 ![LPNewSession](https://i.imgur.com/vABz89y.png)
 
 # Search
@@ -61,7 +36,6 @@ if NewSession
 ![LPSearch](https://i.imgur.com/XNvuar3.png)
 
 # USER PROFILE
-**State:** CurrentUser, Projects
 * Backed Projects Index Container
 * * Backed Projects Index
 * * * Backed Projects Index Items
@@ -76,8 +50,6 @@ if NewSession
 ![LPNewProject](https://i.imgur.com/PLyWwgn.png)
 
 # Project Show Page
-**State:** CurrentUser, Projects
-
 * Project Summary Container
 * * Project Current Stats
 * * Project Movie/Image
