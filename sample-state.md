@@ -38,9 +38,10 @@
       11: {
         currentUserId: 11,
         username: "coolDude",
-        location: "Boston, MA"
+        email: "cooldudesemail@aol.com",
+        location: "Boston, MA",
         backedProjects: {1: {title: "Pet Tracker 2.0", pledgeAmount: $75, rewardId: 1}},
-        createdProjectIds: [12]
+        createdProjectIds: [12],
         profileImgUrl: "https://t3.rbxcdn.com/8eb6d047bcda899f3b264e41d1982f45",
         commentIds: [1,3,7]
         // There is a comments page for a user.
@@ -48,19 +49,21 @@
       22: {
         id: 22,
         username: "ballIsLife",
-        location: "New York, NY"
+        email: "lifetimeballer@gmail.com",
+        location: "New York, NY",
         backedProjects: {1: {title: "Pet Tracker 2.0", pledgeAmount: $75, rewardId: 1}},
-        createdProjectIds: []
+        createdProjectIds: [],
         img_url: "https://www.my-wall-decal.com/img/wall_decal_basketball_player_03_s.jpg",
         commentIds: [5, 12]
       },
       33: {
         id: 33,
         username: "blue_toucan",
-        location: "San Francisco, CA"
-        createdProjectIds: []
-        backedProjects: {}
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        email: "iamabird@yahoo.com",
+        location: "San Francisco, CA",
+        createdProjectIds: [],
+        backedProjects: {},
+        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         commentIds: [60]
       }
     }
