@@ -11,9 +11,9 @@
 * `/:categoryName` -index page for projects with that category
 * `/start` -create new project
 * `/projects/:userId/:projectId/edit` -edit project
-* `/projects/:projectId/:projectName -project main page
-* `/projects/:projectId/:projectName/comments -display backer comments index for project
-* `/projects/:projectId/:projectName/updates -displays list of updates associated with project
+* `/projects/:projectId/:projectName` -project main page
+* `/projects/:projectId/:projectName/comments` -display backer comments index for project
+* `/projects/:projectId/:projectName/updates` -displays list of updates associated with project
 * `/projects/:projectId/:projectName/posts/:updateId` -displays full update for project
 * `/projects/:projectId/:projectName/faqs` -displays frequently asked question for project
 * `/projects/:projectId/:projectName/description` -displays main description for project
