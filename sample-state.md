@@ -1,12 +1,3 @@
-{1: {id: 1, title: "The Pet Tracker Device", description: "You will receive a single pet tracker device 3 months prior to market launch", estimatedDelivery: "December 2019", pledgeAmount: "$75"}}
-
-{1: {title: "We are funded!", body: "We can't believe it! We are completely funded in less than a day! Thank you so much and please look forward to more updates going forward!"}}
-
-Pizza:
-{1: {id: 1, title: "digital copy", description: "You will receive a digital pdf of the pizza book", estimatedDelivery: "June 2018", pledgeAmount: "$10"}, 2: {id: 2, title: "physical copy", description: "You will receive a digital pdf and a hardcover copy of the pizza book", estimatedDelivery: "August 2018", pledgeAmount: "$20"}}
-
-{1: {title: "We have launched our campaign!", body: "We are so excited to see who is excited for our pizza book! Please look forward to more updates going forward!"}, 2: {title: "Bug in the system?", body: "Hello! It has been 10 full days and not a single person has noticed our campaign. We are going to speak with the Launchpad devs to see if there is a bug in the system."} 3: {title: "Last day of the campaign", body: "Alas we have made it to the final day of our campaign and nobody appears to want our pizza book. We will try again with a better food product! ice cream!}}
-
 ```
 {
   entities: {
@@ -98,12 +89,12 @@ Pizza:
         projectIds: [2,4,10,14,18,19,20]
       },
       2: {
-        id: 2
+        id: 2,
         name: "technology", 
         projectIds: [1,3,5,6,7,8,13,15]
       },
       3: {
-        id: 3
+        id: 3,
         name: "games", 
         projectIds: [7,9,11,15,17]}
      }
@@ -111,29 +102,35 @@ Pizza:
   rewards: {
       1: {
         id: 1
-        title: "the pet tracker device!"
-        description: "you will receive one of these!"
-        estimatedDelivery: "June 2018"
-        pledgeAmount: "$75"        
+        title: "the pet tracker device!",
+        description: "you will receive one of these!",
+        estimatedDelivery: "June 2018",
+        pledgeAmount: "$75",    
+        userIds: [1,5,6]
+        projectId: [1]
    }
       2: {
-        id: 2
-        title: "the pizza book"
-        description: "you get the book!"
-        estimatedDelivery: "May 2018"
-        pledgeAmount: "$20"   
+        id: 2,
+        title: "the pizza book",
+        description: "you get the book!",
+        estimatedDelivery: "May 2018",
+        pledgeAmount: "$20",
+        userIds: [2,3,4]
+        projectId: [2]
    }
   },
   updates: {
       1: {
-        id: 1
-        title: "We are funded"
-        body: "I can't believe it!"    
+        id: 1,
+        title: "We are funded",
+        body: "I can't believe it!",  
+        projectId: [1]
    }
       2: {
-        id: 2
-        title: "The pizza book is going to be amazing!"
-        body: "Love how the book is coming together."
+        id: 2,
+        title: "The pizza book is going to be amazing!",
+        body: "Love how the book is coming together.",
+        projectId: [2]
    }
   }
  }
