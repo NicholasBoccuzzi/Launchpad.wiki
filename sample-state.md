@@ -109,14 +109,14 @@ Pizza:
      }
    },
   rewards: {
-      1. {
+      1: {
         id: 1
         title: "the pet tracker device!"
         description: "you will receive one of these!"
         estimatedDelivery: "June 2018"
         pledgeAmount: "$75"        
    }
-      2. {
+      2: {
         id: 2
         title: "the pizza book"
         description: "you get the book!"
@@ -125,12 +125,12 @@ Pizza:
    }
   },
   updates: {
-      1. {
+      1: {
         id: 1
         title: "We are funded"
         body: "I can't believe it!"    
    }
-      2. {
+      2: {
         id: 2
         title: "The pizza book is going to be amazing!"
         body: "Love how the book is coming together."
