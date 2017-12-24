@@ -1,6 +1,6 @@
 **1. New account creation, login, and guest/demo login**
 
-**2. Production README** (NB: check out the sample production README -- you'll write this later)
+**2. Production README**
 
 **3. Heroku Hosting**
 
