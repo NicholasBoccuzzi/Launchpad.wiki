@@ -17,8 +17,8 @@
 * categoryId
 * summary
 * body
-* rewards
-* updates
+* rewardIds
+* updateIds
 * creatorId
 * likes
 * daysRemaining
@@ -29,6 +29,18 @@
 * projectId
 * userId
 * body
+
+# Rewards
+* UserId
+* ProjectId
+* Body
+* Amount
+
+# Updates 
+* ProjectId
+* Body
+* Summary
+
 
 # category
 * id
