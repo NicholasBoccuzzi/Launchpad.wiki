@@ -19,6 +19,9 @@
 * Projects are associated with one or more category id
 * Projects are able to be sorted by category
 
-
 8. Bonus: Likes
+* User is able to like a project
+* Project is able to display number of likes
+
 9. Bonus: Credit card payments
+* User is able to securely pay for a project reward
