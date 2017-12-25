@@ -29,5 +29,19 @@
 * `GET /api/projects` returns relevant projects (filtered by data/params)
 * `GET /api/projects/:id` returns a project
 * `POST /api/projects` creates a new project
-* `PATCH /api/projects` updates a new project
-* `DELETE /api/projects` deletes a new project
+* `PATCH /api/projects/:id` updates a project
+* `DELETE /api/projects/:id` deletes a project
+
+## rewards
+* `GET /api/projects/:id/rewards` returns relevant projects 
+* `GET /api/projects/:id/rewards/:id` returns a project reward
+* `POST /api/projects/:id/rewards` creates a new project reward
+* `PATCH /api/projects/:id/rewards/:id` updates a single project reward 
+* `DELETE /api/projects/:id/rewards/:id` deletes a single project reward
+
+## updates
+* `GET /api/projects/:id/updates` returns a project's updates
+* `GET /api/projects/:id/updates/:id` returns a single project update
+* `POST /api/projects/:id/updates` creates a new project update
+* `PATCH /api/projects/:id/updates/:id` updates a single project update
+* `DELETE /api/projects/:id/updates/:id` deletes a single project update
