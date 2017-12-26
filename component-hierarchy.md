@@ -7,7 +7,7 @@
 
 # Home Page
  * ProjectIndex
-   * Project Index Featured Item
+   * Project Index Item
    * Project Index List
    * Project Index List Items
 
