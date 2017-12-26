@@ -9,7 +9,7 @@
 * `/discover` -projects index (redirects to `/discover/advanced`)
 * `/discover/:categoryId` -search by category
 * `/:categoryName` -index page for projects with that category
-* `/start` -create new project
+* `/startProject` -create new project
 * `/projects/:projectId/edit` -edit project
 * `/projects/:projectId/` -project main page
 * `/projects/:projectId/comments` -display backer comments index for project
