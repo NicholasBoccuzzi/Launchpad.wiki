@@ -6,7 +6,7 @@ Understanding Launchpad:
 
 * [MVP List](https://github.com/NicholasBoccuzzi/Launchpad/wiki/mvp-list)
 
-* [Routes](https://github.com/NicholasBoccuzzi/Launchpad/wiki/routes)
+* [Routes](https://github.com/NicholasBoccuzzi/Launchpad/wiki/LaunchPad-Routes)
 
 * [Sample State](https://github.com/NicholasBoccuzzi/Launchpad/wiki/sample-state)
 
