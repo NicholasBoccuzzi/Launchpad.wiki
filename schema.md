@@ -23,13 +23,6 @@
 * likes
 * daysRemaining
 
-
-# Comments
-* id
-* projectId
-* userId
-* body
-
 # Rewards
 * UserId
 * ProjectId
@@ -41,6 +34,11 @@
 * Body
 * Summary
 
+# Comments
+* id
+* projectId
+* userId
+* body
 
 # category
 * id
