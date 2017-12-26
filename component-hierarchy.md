@@ -67,4 +67,4 @@ if NewSession
   * Project Rewards Index
      * Project Rewards List Items
 
-![LPProjectShow](https://i.imgur.com/4lkt9IZ.png)
+![LPProjectShow](https://i.imgur.com/uhGnXN2.png)
