@@ -4,7 +4,7 @@ Understanding Launchpad:
 
 * [Component Hierarchy](https://github.com/NicholasBoccuzzi/Launchpad/wiki/component-hierarchy)
 
-* [MVP List](https://github.com/NicholasBoccuzzi/Launchpad/wiki/mvp-list)
+* [MVP List](https://github.com/NicholasBoccuzzi/Launchpad/wiki/MVP-List)
 
 * [Routes](https://github.com/NicholasBoccuzzi/Launchpad/wiki/LaunchPad-Routes)
 
