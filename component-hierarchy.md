@@ -14,7 +14,7 @@
 * Link Index
   * Link Index List Items
 
-![LPHome](https://i.imgur.com/do0mhBv.png)
+![LPHome](https://i.imgur.com/ksCkKWZ.png)
 
 
 # New User/Session Page
