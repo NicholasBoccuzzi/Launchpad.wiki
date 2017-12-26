@@ -11,7 +11,7 @@
 ![LPUserProfile](https://i.imgur.com/xASjcIp.png)
 
 # New Project
-![LPNewProject](https://i.imgur.com/PLyWwgn.png)
+![LPNewProject](https://i.imgur.com/PUACgN7.png)
 
 # Project Profile
 ![LPProjectProfile](https://i.imgur.com/4lkt9IZ.png)
