@@ -6,14 +6,13 @@
 
 
 # Home Page
-* ProjectIndexContainer (Category Tabs)
-  * ProjectIndex
-    * Project Index Items
-    * Project Index List
-      * Project Index List Items
+ * ProjectIndex
+   * Project Index Featured Item
+   * Project Index List
+   * Project Index List Items
 
-* LinkIndexContainer
-  * Link Index
+* Link Index
+  * Link Index List Items
 
 ![LPHome](https://i.imgur.com/do0mhBv.png)
 
