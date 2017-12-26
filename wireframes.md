@@ -1,5 +1,5 @@
 # HomePage
-![LPHomePage](https://i.imgur.com/do0mhBv.png)
+![LPHomePage](https://i.imgur.com/ksCkKWZ.png)
 
 # New User/Session
 ![LPNewSession](https://i.imgur.com/vABz89y.png)
