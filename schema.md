@@ -34,14 +34,15 @@
 * Body
 * Summary
 
+# Category
+* id
+* name
+* projectId
+
 # Comments
 * id
 * projectId
 * userId
 * body
 
-# category
-* id
-* name
-* projectId
 
