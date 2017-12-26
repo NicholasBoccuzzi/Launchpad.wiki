@@ -20,41 +20,43 @@
 
 # New User/Session Page
 if NewUser 
-* UserFormContainer
-  * UserForm
+* UserForm
 
 if NewSession
-* SessionFormContainer
-  * SessionForm
+* SessionForm
+
 
 ![LPNewSession](https://i.imgur.com/vABz89y.png)
 
 # Search
-* SearchIndexContainer
+* SearchIndex
   * SearchIndexListItems
 
 ![LPSearch](https://i.imgur.com/XNvuar3.png)
 
 # USER PROFILE
-* Backed Projects Index Container
-  * Backed Projects Index
-    * Backed Projects Index Items
+* Backed Projects Index
+  * Backed Projects Index Items
 
 ![LPUserProfile](https://i.imgur.com/xASjcIp.png)
 
 # New Project
-* New Project Form Container
-  * New Project Form
-  * New Project Tabs
+* New Project Form
+  * Basics
+  * Rewards
+  * Story
+  * About you
+  * Account
+
 
 ![LPNewProject](https://i.imgur.com/PLyWwgn.png)
 
 # Project Show Page
-* Project Summary Container
-  * Project Current Stats
-  * Project Movie/Image
-  * Project Summary Body
-  * Project Title
+* Project Summary
+  * Current Stats
+  * Movie/Image
+  * Summary Body
+  * Title
 
 * Project Container
   * Project Nav
