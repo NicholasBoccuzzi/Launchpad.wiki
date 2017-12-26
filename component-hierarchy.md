@@ -19,17 +19,17 @@
 
 # New User/Session Page
 if NewUser 
-* UserForm
+* User Form
 
 if NewSession
-* SessionForm
+* Session Form
 
 
 ![LPNewSession](https://i.imgur.com/vABz89y.png)
 
 # Search
-* SearchIndex
-  * SearchIndexListItems
+* Search Index
+  * Search Index List Items
 
 ![LPSearch](https://i.imgur.com/XNvuar3.png)
 
