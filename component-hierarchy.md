@@ -49,7 +49,7 @@ if NewSession
   * Account
 
 
-![LPNewProject](https://i.imgur.com/PLyWwgn.png)
+![LPNewProject](https://i.imgur.com/PUACgN7.png)
 
 # Project Show Page
 * Project Summary
