@@ -1,6 +1,6 @@
 Welcome to the Launchpad wiki!
 
-Understanding Launchpad:
+The following links will serve the purpose of understanding the ins and outs of Launchpad's source code:
 
 * [Component Hierarchy](https://github.com/NicholasBoccuzzi/Launchpad/wiki/component-hierarchy)
 
