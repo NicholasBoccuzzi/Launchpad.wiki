@@ -14,4 +14,4 @@
 ![LPNewProject](https://i.imgur.com/PUACgN7.png)
 
 # Project Profile
-![LPProjectProfile] (https://i.imgur.com/uhGnXN2.png)
+![LPProjectProfile](https://i.imgur.com/uhGnXN2.png)
