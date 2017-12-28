@@ -2,61 +2,61 @@
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-|id|
-|email|
-|username|
-|location|
-|commentId|
-|img_url|
+|id|integer|not null, primary key|
+|email|string|not null|
+|username|string|not null|
+|location|string|not null|
+|img_url|string|
 
 # Projects
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-|id|
-|title|
-|currentFunding|
-|goal|
-|funded|
-|categoryId|
-|summary|
-|body|
-|creatorId|
-|likes|
-|daysRemaining|
+|id|integer|not null, primary key|
+|title|string|not null|
+|currentFunding|integer|not null|
+|goal|integer|not null|
+|funded|boolean|default false, not null|
+|categoryId|integer|not null|
+|summary|string|not null|
+|body|string|not null|
+|creatorId|integer|not null|
+|daysRemaining|integer|not null|
 
 # Rewards
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-|userId|
-|projectId|
-|body|
-|amount|
+|id|integer|not null, primary key|
+|userId|integer|not null, foreign key|
+|projectId|integer|not null, foreign key|
+|body|string|not null|
+|amount|integer|not null|
 
 # Updates 
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-|projectId|
-|body|
-|summary|
+|id|integer|not null, primary key|
+|projectId|integer|not null, foreign key|
+|body|string|not null|
+|summary|string|not null|
 
 # Category
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-|id|
-|name|
-|projectId|
+|id|integer|not null, primary key|
+|name|string|not null|
+|projectId|integer|not null, foreign key|
 
 # Comments
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-|id|
-|projectId|
-|userId|
-|body|
+|id|integer|not null, primary key|
+|projectId|integer|not null, foreign key|
+|userId|integer|not null, foreign key|
+|body|string|not null|
 
 
