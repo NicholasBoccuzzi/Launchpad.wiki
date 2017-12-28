@@ -2,7 +2,7 @@
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-* id
+ id
 * email
 * username
 * location
@@ -10,6 +10,9 @@
 * img_url
 
 # Projects
+
+| column name | data type | details |
+| ------------- | ------------- | ------------- |
 * id
 * title
 * currentFunding
@@ -23,22 +26,34 @@
 * daysRemaining
 
 # Rewards
+
+| column name | data type | details |
+| ------------- | ------------- | ------------- |
 * userId
 * projectId
 * body
 * amount
 
 # Updates 
+
+| column name | data type | details |
+| ------------- | ------------- | ------------- |
 * projectId
 * body
 * summary
 
 # Category
+
+| column name | data type | details |
+| ------------- | ------------- | ------------- |
 * id
 * name
 * projectId
 
 # Comments
+
+| column name | data type | details |
+| ------------- | ------------- | ------------- |
 * id
 * projectId
 * userId
