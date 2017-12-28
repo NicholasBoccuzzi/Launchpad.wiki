@@ -26,6 +26,7 @@
 |body|string|not null|
 |creatorId|integer|not null|
 |daysRemaining|integer|not null|
+
 **belongs to: user, category**
 **has many: rewards, updates**
 
@@ -39,6 +40,7 @@
 |projectId|integer|not null, foreign key|
 |body|string|not null|
 |amount|integer|not null|
+
 **belongs to: user, project**
 
 
@@ -50,6 +52,7 @@
 |projectId|integer|not null, foreign key|
 |body|string|not null|
 |summary|string|not null|
+
 **belongs to: project**
 
 # Category
@@ -58,6 +61,7 @@
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
 |name|string|not null|
+
 **has many: projects**
 
 # Comments
@@ -68,6 +72,7 @@
 |projectId|integer|not null, foreign key|
 |userId|integer|not null, foreign key|
 |body|string|not null|
+
 **belongs to: user, project**
 
 
