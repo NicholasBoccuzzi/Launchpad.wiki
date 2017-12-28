@@ -39,6 +39,7 @@
 |id|integer|not null, primary key|
 |userId|integer|not null, foreign key|
 |projectId|integer|not null, foreign key|
+|estimatedDelivery|string|not null|
 |body|string|not null|
 |amount|integer|not null|
 
