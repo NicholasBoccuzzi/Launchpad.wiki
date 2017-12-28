@@ -28,6 +28,7 @@
 |daysRemaining|integer|not null|
 
 **belongs to: user, category**
+
 **has many: rewards, updates**
 
 
