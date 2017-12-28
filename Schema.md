@@ -66,6 +66,7 @@
 **has many: projects**
 
 #ProjectCategory
+
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
