@@ -3,8 +3,6 @@
 * email
 * username
 * location
-* backedProjects
-* createdProjectsId
 * commentId
 * img_url
 
@@ -17,22 +15,20 @@
 * categoryId
 * summary
 * body
-* rewardIds
-* updateIds
 * creatorId
 * likes
 * daysRemaining
 
 # Rewards
-* UserId
-* ProjectId
-* Body
-* Amount
+* userId
+* projectId
+* body
+* amount
 
 # Updates 
-* ProjectId
-* Body
-* Summary
+* projectId
+* body
+* summary
 
 # Category
 * id
