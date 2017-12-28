@@ -11,8 +11,8 @@
         category: "technology",
         summary: "Worlds most advanced leash attachment for tracking your pet's location.",
         body: "using the latest in technologies, we here at puppy studios....",
-        rewardsId: [1]
-        updatesId: [1]
+        rewardsIds: [1]
+        updatesIds: [4]
         creatorId: 1,
         likes: 12,
         daysRemaining: 26
@@ -26,8 +26,8 @@
         category: "books",
         summary: "Worlds most advanced leash attachment for tracking your pet's location.",
         body: "This is the ultimate pizza recipe book......",
-        rewards: [1,2],
-        updates: [1,2,3]
+        rewardsIds: [2,3],
+        updatesIds: [1,2,3]
         imgUrl: "https://images-na.ssl-images-amazon.com/images/I/61sm7fqlwyL.jpg",
         creatorId: 3,
         likes: 0,
@@ -76,7 +76,7 @@
         projectId: 1
       },
       2: {
-        id: 1
+        id: 2
         body: "Hello!"
         userId: 510
         projectId: 14
