@@ -13,6 +13,7 @@
         body: "using the latest in technologies, we here at puppy studios....",
         rewardsIds: [1]
         updatesIds: [4]
+        backers: [11, 22]
         creatorId: 1,
         likes: 12,
         daysRemaining: 26
@@ -41,7 +42,7 @@
         username: "coolDude",
         email: "cooldudesemail@aol.com",
         location: "Boston, MA",
-        backedProjects: {1: {title: "Pet Tracker 2.0", pledgeAmount: $75, rewardId: 1}},
+        backedProjectsIds: [1]
         createdProjectIds: [12],
         profileImgUrl: "https://t3.rbxcdn.com/8eb6d047bcda899f3b264e41d1982f45",
         commentIds: [1,3,7]
@@ -52,7 +53,7 @@
         username: "ballIsLife",
         email: "lifetimeballer@gmail.com",
         location: "New York, NY",
-        backedProjects: {1: {title: "Pet Tracker 2.0", pledgeAmount: $75, rewardId: 1}},
+        backedProjectsIds: [1]
         createdProjectIds: [],
         imgUrl: "https://www.my-wall-decal.com/img/wall_decal_basketball_player_03_s.jpg",
         commentIds: [5, 12]
@@ -63,7 +64,7 @@
         email: "iamabird@yahoo.com",
         location: "San Francisco, CA",
         createdProjectIds: [],
-        backedProjects: {},
+        backedProjects: [],
         imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         commentIds: [60]
       }
