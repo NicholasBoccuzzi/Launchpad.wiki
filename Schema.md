@@ -18,18 +18,17 @@
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
 |title|string|not null|
-|currentFunding|integer|not null|
+|current_funding|integer|not null|
 |goal|integer|not null|
 |funded|boolean|default false, not null|
-|categoryId|integer|not null|
 |summary|string|not null|
 |body|string|not null|
-|creatorId|integer|not null|
-|daysRemaining|integer|not null|
+|creator_id|integer|not null|
+|days_remaining|integer|not null|
 
-**belongs to: user, category**
+**belongs to: user**
 
-**has many: rewards, updates**
+**has many: rewards, updates, categories**
 
 
 # Rewards
@@ -38,8 +37,8 @@
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
 |userId|integer|not null, foreign key|
-|projectId|integer|not null, foreign key|
-|estimatedDelivery|string|not null|
+|project_id|integer|not null, foreign key|
+|estimated_delivery|string|not null|
 |body|string|not null|
 |amount|integer|not null|
 
@@ -51,7 +50,7 @@
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
-|projectId|integer|not null, foreign key|
+|project_id|integer|not null, foreign key|
 |body|string|not null|
 |summary|string|not null|
 
@@ -66,13 +65,22 @@
 
 **has many: projects**
 
+#ProjectCategory
+| column name | data type | details |
+| ------------- | ------------- | ------------- |
+|id|integer|not null, primary key|
+|category_id|integer|not null, foreign key|
+|project_id|integer|not null, foreign key|
+
+**belongs to: project, category**
+
 # Comments
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
-|projectId|integer|not null, foreign key|
-|userId|integer|not null, foreign key|
+|project_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key|
 |body|string|not null|
 
 **belongs to: user, project**
