@@ -65,7 +65,7 @@
 
 **has many: projects**
 
-#ProjectCategory
+# ProjectCategory
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
