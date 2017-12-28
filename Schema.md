@@ -1,4 +1,6 @@
 # Users
+
+column name |data type | details
 * id
 * email
 * username
