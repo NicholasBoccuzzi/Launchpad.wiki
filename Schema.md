@@ -9,7 +9,7 @@
 |password_digest|string|not null|
 |location|string|not null|
 |img_url|string|
-| ------------- | ------------- | ------------- |
+
 **has many: projects, rewards, comments**
 
 # Projects
