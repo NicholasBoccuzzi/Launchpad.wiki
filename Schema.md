@@ -25,10 +25,13 @@
 |body|string|not null|
 |creator_id|integer|not null|
 |days_remaining|integer|not null|
+|category|integer|not null|
+|subcategory|integer| |
 
 **belongs to: user**
 
-**has many: rewards, updates, categories**
+**has many: rewards, updates**
+**belongs to: category, subcategory**
 
 
 # Rewards
@@ -63,17 +66,17 @@
 |id|integer|not null, primary key|
 |name|string|not null|
 
-**has many: projects**
+**has many: projects, subcategories**
 
-# ProjectCategory
+# Subcategory
 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
+|name|string|not null|
 |category_id|integer|not null, foreign key|
-|project_id|integer|not null, foreign key|
 
-**belongs to: project, category**
+**belongs to: category**
 
 # Comments
 
