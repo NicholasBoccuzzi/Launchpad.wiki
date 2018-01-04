@@ -19,7 +19,7 @@
 |id|integer|not null, primary key|
 |title|string|not null|
 |current_funding|integer|not null|
-|goal|integer|not null|
+|funding_goal|integer|not null|
 |funded|boolean|default false, not null|
 |summary|string|not null|
 |body|string|not null|
