@@ -25,6 +25,9 @@
 * GET /api/users - returns the user information for the User Search feature
 * POST /api/users - sign up
 
+## categories
+* GET /api/categories - returns all categories
+
 ## projects
 * `GET /api/projects` returns relevant projects (filtered by data/params)
 * `GET /api/projects/:id` returns a project
