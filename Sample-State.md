@@ -94,7 +94,6 @@
         id: 2,
         name: "technology", 
         projectIds: [1,3,5,6,7,8,13,15]
-        subcategories: [4,5,6]
       },
       3: {
         id: 3,
