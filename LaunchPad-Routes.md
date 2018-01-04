@@ -27,6 +27,7 @@
 
 ## categories
 * GET /api/categories - returns all categories
+* GET /api/categories/:id returns a category
 
 ## projects
 * `GET /api/projects` returns relevant projects (filtered by data/params)
