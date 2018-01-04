@@ -25,8 +25,8 @@
 |body|string|not null|
 |creator_id|integer|not null|
 |days_remaining|integer|not null|
-|category|integer|not null|
-|subcategory|integer| |
+|category | string | not null |
+|subcategory | string |  |
 
 **belongs to: user**
 
