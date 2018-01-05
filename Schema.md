@@ -24,7 +24,7 @@
 |summary|string|not null|
 |body|string|not null|
 |creator_id|integer|not null|
-|days_remaining|integer|not null|
+|deadline|datetime|not null|
 |category | string | not null |
 |subcategory | string |  |
 
