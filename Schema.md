@@ -39,7 +39,6 @@
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
 |id|integer|not null, primary key|
-|userId|integer|not null, foreign key|
 |project_id|integer|not null, foreign key|
 |estimated_delivery|string|not null|
 |body|string|not null|
